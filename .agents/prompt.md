@@ -3,11 +3,11 @@
 1. Prepare the design token / typography from the site
 2. Prepare a planning to develop the shop site rebuild using the design token
 3. plan should include the UI components, each component to have own QA checks. Components to compose the pages. 4. prepare 4 agents in main directory to orchestrate the development:
-    - Architect: using Fable 5.2 effort medium
-    - Sr. Front Dev: using Opus 5.5 effort medium
-    - Sr. Back Dev: using Sonnet 5.5 effort high
-    - QA: using Sonnet 5.5 effort high
-    - Orchestrator: to keep the status updated
+    - `Architect`: using Fable 5.2 effort medium
+    - `Sr. Front Dev`: using Opus 5.5 effort medium
+    - `Sr. Back Dev`: using Sonnet 5.5 effort high
+    - `QA`: using Sonnet 5.5 effort high
+    - `Orchestrator`: to keep the status updated
 
 Initial step would be to plan and prepare the checklist of tasks.
 
